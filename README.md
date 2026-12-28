@@ -8,6 +8,8 @@ Este proyecto forma parte de las prácticas del módulo de SQL y tiene como obje
 A través de estas consultas se busca identificar tanto los productos que no registran ventas como las ventas asociadas a productos que no se encuentran en el catálogo, situaciones que podrían indicar oportunidades comerciales o inconsistencias en los datos.
 
 ---------------------------------------------------------------------------------------------------------------
+**Motor utilizado:** MySQL 8.x.
+
 Estructura de la base de datos
 
 Para realizar el ejercicio se trabajó con dos tablas relacionadas mediante el campo producto_id:
